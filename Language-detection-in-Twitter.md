@@ -4,9 +4,9 @@
 <p align="center">
 Language detectors can vary in their way of working. Some are based on N-gram profiles, other on word lists (_dictionaries_).
 </p>
-<p align="center">
+
 <FONT SIZE="6">Beispieltext</FONT>
-</p>
+
 
 
 

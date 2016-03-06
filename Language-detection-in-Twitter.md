@@ -13,9 +13,19 @@ We evaluated in total **five** different Language Detector implementations. The 
 
 ![](http://i.imgur.com/Zs17ROu.png)
 
-The two corpora we evaluated on are the **TwitterLID **and **LIGA **corpus which both only contain tweets. Each corpus has their own different set of languages and thus we cannot use a corpora pool. We also limit the range of languages for each Language Identifier, so if a corpus consists of _German_ and _English_ tweets a Language Detector cannot classify one of them as _Italian_. To do so, some implementations need a separate configuration file. We also measure the runtime of each identifier before the execution starts and directly after it ends. Finally, after evaluating the classification choices we store all results in a file for further inspections. The workflow can be seen below.
+The two corpora we evaluated on are the **TwitterLID** and **LIGA**corpus which both only contain tweets. Each corpus has their own different set of languages and thus we cannot use a corpora pool. We also limit the range of languages for each Language Identifier, so if a corpus consists of _German_ and _English_ tweets a Language Detector cannot classify one of them as _Italian_. To do so, some implementations need a separate configuration file. We also measure the runtime of each identifier before the execution starts and directly after it ends. Finally, after evaluating the classification choices we store all results in a file for further inspections. The workflow can be seen below.
 
 ![](http://i.imgur.com/60nszKU.png)
 
+### Results
 
+![](http://i.imgur.com/cxmexlV.png)
+
+The TwitterLID corpus is split into training and test set.
+
+![](http://i.imgur.com/AWHbLSS.png)
+
+![](http://i.imgur.com/aUoiCkY.png)
+
+Surprisingly, the Language Detector Web1T reaches the best accuracy, even though N-gram based Language Identifiers are considered as state of the art. On the other hand, we can cleary see that N-Gram tokenization provides a better speed and thus Optimaize provides the best compromise of speed and accuracy.
 

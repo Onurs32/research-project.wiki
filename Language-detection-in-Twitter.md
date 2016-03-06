@@ -4,6 +4,7 @@ Language detection is one of the most important steps in Natural Language Proces
 
 Language detectors can vary in their way of working. Some are based on N-gram profiles, other on word lists (_dictionaries_).
 
-<center> Experimental setup</center>
+.center[Centered text]
+
 
 

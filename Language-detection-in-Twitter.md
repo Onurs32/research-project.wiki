@@ -5,8 +5,9 @@
 Language detectors can vary in their way of working. Some are based on N-gram profiles, other on word lists (_dictionaries_).
 </p>
 <p align="center">
-<big>Bigger text</big>
+<big>
   Experimental Setting
+</big>
 </p>
 
 

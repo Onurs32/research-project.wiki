@@ -21,11 +21,11 @@ The two corpora we evaluated on are the **TwitterLID** and **LIGA**corpus which 
 
 ![](http://i.imgur.com/cxmexlV.png)
 
-The TwitterLID corpus is split into training and test set.
+The _TwitterLID_ corpus is split into _training_ and _test set_.
 
 ![](http://i.imgur.com/AWHbLSS.png)
 
 ![](http://i.imgur.com/aUoiCkY.png)
 
-Surprisingly, the Language Detector Web1T reaches the best accuracy, even though N-gram based Language Identifiers are considered as state of the art. On the other hand, we can cleary see that N-Gram tokenization provides a better speed and thus Optimaize provides the best compromise of speed and accuracy.
+Surprisingly, the _Language Detector Web1T_ reaches the best accuracy, even though N-gram based Language Identifiers are considered as state of the art. On the other hand, we can cleary see that N-Gram tokenization provides a better speed and thus _Optimaize_ is suitable if you wish a good combination of speed and accuracy.
 

@@ -9,6 +9,9 @@ Language detectors can vary in their way of working. Some are based on N-gram pr
 
 ### Experimental Setting
 
+We evaluated in total five different Language Detector implementations on two different corpora. The identifiers and their working method are listed below.
+
+![](http://i.imgur.com/Zs17ROu.png)
 
 
 

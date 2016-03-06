@@ -9,11 +9,13 @@ Language detectors can vary in their way of working. Some are based on N-gram pr
 
 ### Experimental Setting
 
-We evaluated in total five different Language Detector implementations on two different corpora. The identifiers and their working method are listed below.
+We evaluated in total **five** different Language Detector implementations. The identifiers and their working method are listed below.
 
 ![](http://i.imgur.com/Zs17ROu.png)
 
+The two corpora we evaluated on are the **TwitterLID **and **LIGA **corpus which both only contain tweets. Each corpus has their own different set of languages and thus we cannot use a corpora pool. We also limit the range of languages for each Language Identifier, so if a corpus consists of _German _and _English _tweets a Language Detector cannot classify one of them as _Italian_. To do so, some implementations need a separate configuration file. We also measure the runtime of each identifier before the execution starts and directly after it ends. Finally, after evaluating the classification choices we store all results in a file for further inspections. The workflow can be seen below.
 
+![](http://i.imgur.com/Zs17ROu.png)
 
 
 
